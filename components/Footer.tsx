@@ -5,24 +5,24 @@ export function Footer() {
   return (
     <footer
       id="contact"
-      className="relative py-16 md:py-24"
+      className="relative py-[var(--space-section)]"
       role="contentinfo"
       aria-labelledby="footer-heading"
     >
-      <div className="mx-auto max-w-4xl px-6 lg:px-12">
-        <div className="flex items-center gap-3">
+      <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-12">
+        <div className="flex items-center justify-center gap-3">
           <span
-            className="h-3 w-3 rounded-full bg-[var(--color-accent-red)]"
+            className="size-3 shrink-0 rounded-full bg-[var(--color-accent-red)]"
             aria-hidden
           />
           <h2
             id="footer-heading"
-            className="font-display text-4xl font-normal text-foreground md:text-5xl lg:text-6xl"
+            className="font-display text-fluid-section font-normal text-foreground"
           >
             Eind!
           </h2>
         </div>
-        <p className="mx-auto mt-6 max-w-2xl text-center text-lg leading-relaxed text-muted">
+        <p className="mx-auto mt-4 max-w-2xl text-center text-[var(--text-body)] leading-relaxed text-muted sm:mt-6 sm:text-lg">
           Je hebt het einde van mijn portfolio website bereikt! Als je vragen hebt,
           feedback wilt delen of geïnteresseerd bent in een samenwerking, neem dan
           gerust contact met me op.
@@ -34,12 +34,11 @@ export function Footer() {
         </div>
       </div>
 
-      {/* Decorative green square - bottom left */}
       <div
-        className="pointer-events-none absolute bottom-0 left-0 hidden opacity-30 md:block"
+        className="pointer-events-none absolute bottom-0 left-0 hidden opacity-20 md:block"
         style={{ transform: "translate(-15%, 20%) rotate(45deg)" }}
       >
-        <DecorativeSquare size={280} />
+        <DecorativeSquare className="w-[min(16rem,22vw)] h-[min(16rem,22vw)]" />
       </div>
     </footer>
   );

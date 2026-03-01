@@ -7,17 +7,17 @@ export function BlogSection() {
   return (
     <section
       id="blog"
-      className="relative py-16 md:py-24"
+      className="relative py-[var(--space-section)]"
       aria-labelledby="blog-heading"
     >
-      <div className="mx-auto max-w-4xl px-6 text-center lg:px-12">
+      <div className="mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-12">
         <h2
           id="blog-heading"
-          className="font-display text-4xl font-normal text-foreground md:text-5xl lg:text-6xl"
+          className="font-display text-fluid-section font-normal text-foreground"
         >
           Mijn persoonlijke blog:
         </h2>
-        <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-muted">
+        <p className="mx-auto mt-4 max-w-2xl text-[var(--text-body)] leading-relaxed text-muted sm:mt-6 sm:text-lg">
           Daarnaast vind ik het ook leuk om over onderwerpen te schrijven die ik
           tegen kom tijdens het ontwikkelen. Benieuwd naar mijn dagelijkse struggles
           en leerpunten? Lees hier meer:

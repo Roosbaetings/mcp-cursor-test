@@ -13,6 +13,13 @@
   --color-accent-green: #4acc2a;
   --color-accent-red: #f77575;
   --color-decorative-line: #2c2c30;
+  /* Fluid type scale (clamp(min, preferred, max)) */
+  --text-hero: clamp(2.5rem, 5vw + 1.5rem, 4.375rem);
+  --text-section: clamp(2rem, 4vw + 1rem, 3.75rem);
+  --text-body: clamp(1rem, 0.5vw + 0.95rem, 1.125rem);
+  --text-lead: clamp(1.125rem, 1.5vw + 0.75rem, 1.5rem);
+  --space-section: clamp(3rem, 6vw, 6rem);
+  --space-block: clamp(1.5rem, 3vw, 2.5rem);
 }
 
 .dark {
@@ -35,7 +42,13 @@
   body {
     @apply bg-background text-foreground antialiased;
   }
-  /* Focus visible for keyboard users (accessibility) */
+  /* Soft gradient at bottom of page for a friendlier feel */
+  body.min-h-screen {
+    background: linear-gradient(180deg, var(--color-background) 0%, var(--color-background) 82%, rgba(74, 204, 42, 0.05) 100%);
+  }
+  .dark body.min-h-screen {
+    background: linear-gradient(180deg, var(--color-background) 0%, var(--color-background) 82%, rgba(94, 230, 76, 0.07) 100%);
+  }
   :focus-visible {
     outline: 2px solid var(--color-accent-green);
     outline-offset: 2px;
@@ -45,7 +58,6 @@
   }
 }
 
-/* Reduced motion preference */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { Logo } from "./Logo";
 import { ButtonLink } from "./ButtonLink";
 import { ThemeToggle } from "./ThemeToggle";
 
@@ -12,7 +13,7 @@ const navItems = [
 ] as const;
 
 const linkClass =
-  "text-lg text-foreground underline-offset-4 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-accent-green)]";
+  "text-[var(--text-body)] text-foreground underline-offset-4 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-accent-green)] sm:text-lg";
 
 export function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -22,20 +23,13 @@ export function Header() {
       className="sticky top-0 z-50 flex w-full items-center justify-between border-b border-border/50 bg-background/95 px-6 py-4 backdrop-blur supports-[backdrop-filter]:bg-background/80"
       role="banner"
     >
-      <div className="flex items-center gap-4">
+      <div className="flex items-center gap-3 sm:gap-4">
         <Link
           href="#"
-          className="flex items-center gap-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-accent-green)]"
+          className="flex items-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-accent-green)] focus-visible:rounded"
           aria-label="Naar begin van de pagina"
         >
-          <span
-            className="h-3 w-3 rounded-full bg-[var(--color-accent-red)]"
-            aria-hidden
-          />
-          <span
-            className="h-3 w-3 rounded-full bg-[var(--color-accent-green)]"
-            aria-hidden
-          />
+          <Logo className="h-8 w-11 sm:h-9 sm:w-12 md:h-10 md:w-[5.5rem]" />
         </Link>
         <ThemeToggle />
       </div>

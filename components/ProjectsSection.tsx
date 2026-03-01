@@ -49,23 +49,23 @@ export function ProjectsSection() {
   return (
     <section
       id="projecten"
-      className="relative py-16 md:py-24"
+      className="relative py-[var(--space-section)]"
       aria-labelledby="projecten-heading"
     >
-      <div className="mx-auto max-w-4xl px-6 lg:px-12">
+      <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-12">
         <div className="flex items-center gap-3">
           <span
-            className="h-3 w-3 rounded-full bg-[var(--color-accent-red)]"
+            className="size-3 shrink-0 rounded-full bg-[var(--color-accent-red)]"
             aria-hidden
           />
           <h2
             id="projecten-heading"
-            className="font-display text-4xl font-normal text-foreground md:text-5xl lg:text-6xl"
+            className="font-display text-fluid-section font-normal text-foreground"
           >
             Projecten
           </h2>
         </div>
-        <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted">
+        <p className="mt-4 max-w-2xl text-[var(--text-body)] leading-relaxed text-muted sm:mt-6 sm:text-lg">
           Welkom op mijn projectenplein! Hier deel ik mijn ervaring met impactvolle
           projecten die ik heb gedaan bij Todaytomorrow. Door mijn ervaring met
           verschillende frameworks en doelgroepen, ben ik een echte frontend-duizendpoot

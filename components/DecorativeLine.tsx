@@ -18,8 +18,7 @@ export function DecorativeLine({
 export function DecorativeDiamond({ className = "" }: { className?: string }) {
   return (
     <div
-      className={`rotate-45 rounded-sm bg-[var(--color-accent-green)] ${className}`}
-      style={{ width: 12, height: 12 }}
+      className={`size-3 shrink-0 rotate-45 rounded-sm bg-[var(--color-accent-green)] sm:size-[0.8125rem] ${className}`}
       role="presentation"
       aria-hidden
     />
@@ -28,15 +27,12 @@ export function DecorativeDiamond({ className = "" }: { className?: string }) {
 
 export function DecorativeSquare({
   className = "",
-  size = 469,
 }: {
   className?: string;
-  size?: number;
 }) {
   return (
     <div
-      className={`rotate-45 rounded-[33px] border-2 border-[var(--color-accent-green)] border-solid ${className}`}
-      style={{ width: size, height: size }}
+      className={`aspect-square w-[min(18rem,25vw)] rotate-45 rounded-[2rem] border-2 border-[var(--color-accent-green)] border-solid md:rounded-[33px] ${className}`}
       role="presentation"
       aria-hidden
     />
