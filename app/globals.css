@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-background: #faf9f9;
+  --color-foreground: #2c2c30;
+  --color-muted: #777777;
+  --color-accent: #2c2c30;
+  --color-accent-foreground: #ffffff;
+  --color-card: #ffffff;
+  --color-border: #e5e5e5;
+  --color-accent-green: #4acc2a;
+  --color-accent-red: #f77575;
+  --color-decorative-line: #2c2c30;
+}
+
+.dark {
+  --color-background: #1a1a1c;
+  --color-foreground: #faf9f9;
+  --color-muted: #a3a3a3;
+  --color-accent: #faf9f9;
+  --color-accent-foreground: #2c2c30;
+  --color-card: #252528;
+  --color-border: #3f3f42;
+  --color-accent-green: #5ee64c;
+  --color-accent-red: #f87171;
+  --color-decorative-line: #e5e5e5;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+  /* Focus visible for keyboard users (accessibility) */
+  :focus-visible {
+    outline: 2px solid var(--color-accent-green);
+    outline-offset: 2px;
+  }
+  :focus:not(:focus-visible) {
+    outline: none;
+  }
+}
+
+/* Reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
